@@ -1,10 +1,13 @@
 import Link from "next/link";
-import { tents } from "@/lib/tents-data";
+import { getAllTents, urlFor } from "@/lib/sanity";
 
-export default function TentsPage() {
+export const revalidate = 60;
+
+export default async function TentsPage() {
+  const tents = await getAllTents();
+
   return (
     <main className="bg-ivory text-charcoal">
-      {/* Page header */}
       <section className="bg-charcoal text-ivory">
         <div className="max-w-7xl mx-auto px-6 md:px-10 py-20 md:py-28">
           <p className="font-body text-xs uppercase tracking-[0.3em] text-champagne mb-4">
@@ -19,33 +22,54 @@ export default function TentsPage() {
         </div>
       </section>
 
-      {/* Tent grid */}
       <section className="max-w-7xl mx-auto px-6 md:px-10 py-16 md:py-20">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
-          {tents.map((tent) => (
-            <div key={tent.slug} className="group">
-              {/* TODO: replace with real tent photography */}
-              <Link href={`/tents/${tent.slug}`} className="block">
-                <div className="aspect-[4/5] w-full bg-gradient-to-br from-charcoal via-[#2a2520] to-charcoal border border-charcoal/10 group-hover:border-champagne/50 transition-colors" />
-              </Link>
-              <div className="pt-4">
-                <p className="font-body text-[10px] uppercase tracking-[0.2em] text-champagne mb-1">
-                  {tent.category}
-                </p>
-                <h3 className="font-heading text-xl mb-1">{tent.name}</h3>
-                <p className="font-body text-xs text-stone uppercase tracking-wider mb-3">
-                  {tent.suitable} · {tent.capacity}
-                </p>
-                <Link
-                  href={`/tents/${tent.slug}`}
-                  className="font-body text-xs uppercase tracking-wider text-champagne hover:text-champagne-dark transition-colors"
-                >
-                  View Details →
-                </Link>
-              </div>
-            </div>
-          ))}
-        </div>
+        {tents.length === 0 ? (
+          <p className="font-body text-stone">
+            No tents published yet. Add one in the Sanity Studio.
+          </p>
+        ) : (
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+            {tents.map((tent) => {
+              const image = tent.coverImage || tent.gallery?.[0];
+              return (
+                <div key={tent._id} className="group">
+                  <Link href={`/tents/${tent.slug.current}`} className="block">
+                    <div className="aspect-[4/5] w-full bg-charcoal border border-charcoal/10 group-hover:border-champagne/50 transition-colors overflow-hidden">
+                      {image ? (
+                        <img
+                          src={urlFor(image).width(800).height(1000).url()}
+                          alt={tent.name}
+                          className="w-full h-full object-cover"
+                        />
+                      ) : (
+                        <div className="w-full h-full bg-gradient-to-br from-charcoal via-[#2a2520] to-charcoal" />
+                      )}
+                    </div>
+                  </Link>
+                  <div className="pt-4">
+                    {tent.category && (
+                      <p className="font-body text-[10px] uppercase tracking-[0.2em] text-champagne mb-1">
+                        {tent.category}
+                      </p>
+                    )}
+                    <h3 className="font-heading text-xl mb-1">{tent.name}</h3>
+                    {(tent.suitable || tent.capacity) && (
+                      <p className="font-body text-xs text-stone uppercase tracking-wider mb-3">
+                        {tent.suitable} {tent.suitable && tent.capacity ? "·" : ""} {tent.capacity}
+                      </p>
+                    )}
+                    <Link
+                      href={`/tents/${tent.slug.current}`}
+                      className="font-body text-xs uppercase tracking-wider text-champagne hover:text-champagne-dark transition-colors"
+                    >
+                      View Details →
+                    </Link>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        )}
       </section>
     </main>
   );
