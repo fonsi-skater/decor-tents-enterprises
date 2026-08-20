@@ -64,7 +64,7 @@ export default function FeaturedTents() {
                     Explore
                   </Link>
                   <a
-                    href="https://wa.me/YOURNUMBER"
+                    href="https://wa.me/254737518202"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="font-body text-xs uppercase tracking-wider text-stone hover:text-champagne transition-colors"

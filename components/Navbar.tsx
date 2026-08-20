@@ -41,7 +41,7 @@ export default function Navbar() {
 
         <div className="hidden md:block">
           <a
-            href="https://wa.me/YOURNUMBER"
+            href="https://wa.me/254737518202"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-block bg-champagne hover:bg-champagne-dark text-charcoal font-body text-sm uppercase tracking-wider px-6 py-3 transition-colors"
@@ -78,7 +78,7 @@ export default function Navbar() {
             </Link>
           ))}
           <a
-            href="https://wa.me/YOURNUMBER"
+            href="https://wa.me/254737518202"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-block text-center bg-champagne hover:bg-champagne-dark text-charcoal font-body text-sm uppercase tracking-wider px-6 py-3 mt-2 transition-colors"

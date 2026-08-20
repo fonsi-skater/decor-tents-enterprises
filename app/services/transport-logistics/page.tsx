@@ -52,7 +52,7 @@ export default function TransportLogisticsPage() {
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <a
-              href="https://wa.me/YOURNUMBER"
+              href="https://wa.me/254737518202"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center bg-champagne hover:bg-champagne-dark text-charcoal font-body text-sm uppercase tracking-wider px-8 py-4 transition-colors"
@@ -60,7 +60,7 @@ export default function TransportLogisticsPage() {
               WhatsApp Us
             </a>
             <a
-              href="tel:+254700000000"
+              href="tel:+254737518202"
               className="inline-flex items-center justify-center border border-ivory/30 hover:border-champagne text-ivory hover:text-champagne font-body text-sm uppercase tracking-wider px-8 py-4 transition-colors"
             >
               Call Us

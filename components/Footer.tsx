@@ -41,11 +41,11 @@ export default function Footer() {
             Connect
           </h4>
           <ul className="flex flex-col gap-2 font-body text-sm text-ivory/80">
-            <li><a href="https://wa.me/YOURNUMBER" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+            <li><a href="https://wa.me/254737518202" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
             <li><a href="https://facebook.com/YOURPAGE" target="_blank" rel="noopener noreferrer">Facebook</a></li>
             <li><a href="https://tiktok.com/@YOURPAGE" target="_blank" rel="noopener noreferrer">TikTok</a></li>
-            <li><a href="mailto:info@decortents.com">Email</a></li>
-            <li><a href="tel:+254700000000">Phone</a></li>
+            <li><a href="mailto:fonsialphonce@gmail.com">Email</a></li>
+            <li><a href="tel:+254737518202">Phone</a></li>
           </ul>
         </div>
       </div>

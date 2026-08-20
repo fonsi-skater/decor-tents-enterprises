@@ -36,14 +36,14 @@ export default function ContactPage() {
         <div className="space-y-8">
           <div>
             <p className="font-body text-xs uppercase tracking-wider text-champagne mb-2">Phone</p>
-            <a href="tel:+254700000000" className="font-heading text-xl hover:text-champagne transition-colors">
+            <a href="tel:+254737518202" className="font-heading text-xl hover:text-champagne transition-colors">
               +254 700 000 000
             </a>
           </div>
           <div>
             <p className="font-body text-xs uppercase tracking-wider text-champagne mb-2">WhatsApp</p>
             <a
-              href="https://wa.me/YOURNUMBER"
+              href="https://wa.me/254737518202"
               target="_blank"
               rel="noopener noreferrer"
               className="font-heading text-xl hover:text-champagne transition-colors"
@@ -53,8 +53,8 @@ export default function ContactPage() {
           </div>
           <div>
             <p className="font-body text-xs uppercase tracking-wider text-champagne mb-2">Email</p>
-            <a href="mailto:info@decortents.com" className="font-heading text-xl hover:text-champagne transition-colors">
-              info@decortents.com
+            <a href="mailto:fonsialphonce@gmail.com" className="font-heading text-xl hover:text-champagne transition-colors">
+              fonsialphonce@gmail.com
             </a>
           </div>
           <div>

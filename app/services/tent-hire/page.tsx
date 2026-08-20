@@ -53,7 +53,7 @@ export default function TentHirePage() {
             Interested in Hiring a Tent?
           </p>
           <a
-            href="https://wa.me/YOURNUMBER"
+            href="https://wa.me/254737518202"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center bg-champagne hover:bg-champagne-dark text-charcoal font-body text-sm uppercase tracking-wider px-8 py-4 transition-colors"

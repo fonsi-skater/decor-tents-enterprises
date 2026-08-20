@@ -3,7 +3,7 @@ export default function WhatsAppFloatingButton() {
     <>
       {/* Desktop/tablet: floating WhatsApp bubble, bottom-right */}
       <a
-        href="https://wa.me/YOURNUMBER"
+        href="https://wa.me/254737518202"
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Chat on WhatsApp"
@@ -17,7 +17,7 @@ export default function WhatsAppFloatingButton() {
       {/* Mobile: fixed bottom contact bar */}
       <div className="md:hidden fixed bottom-0 left-0 right-0 z-50 grid grid-cols-2 border-t border-champagne/30">
         <a
-          href="https://wa.me/YOURNUMBER"
+          href="https://wa.me/254737518202"
           target="_blank"
           rel="noopener noreferrer"
           className="flex items-center justify-center gap-2 bg-champagne text-charcoal font-body text-sm uppercase tracking-wider py-4"
@@ -25,7 +25,7 @@ export default function WhatsAppFloatingButton() {
           WhatsApp
         </a>
         <a
-          href="tel:+254700000000"
+          href="tel:+254737518202"
           className="flex items-center justify-center gap-2 bg-charcoal text-ivory font-body text-sm uppercase tracking-wider py-4"
         >
           Call
