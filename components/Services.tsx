@@ -3,38 +3,32 @@ import Link from "next/link";
 const services = [
   {
     title: "Event Planning",
-    description:
-      "Professional planning and coordination for private and corporate events, from first concept to final walkthrough.",
+    description: "Professional planning and coordination for private and corporate events, from first concept to final walkthrough.",
     href: "/services/event-planning",
   },
   {
     title: "Tent Manufacturing",
-    description:
-      "Custom event tents and temporary structures, built in-house to fit the scale and style of your event.",
+    description: "Custom event tents and temporary structures, built in-house to fit the scale and style of your event.",
     href: "/services/tent-manufacturing",
   },
   {
     title: "Tent Hire",
-    description:
-      "Professional tents suitable for weddings, corporate functions and outdoor celebrations of every capacity.",
+    description: "Professional tents suitable for weddings, corporate functions and outdoor celebrations of every capacity.",
     href: "/services/tent-hire",
   },
   {
     title: "Event Decor",
-    description:
-      "Venue styling, furniture, lighting, draping, staging and decorative elements that transform a space.",
+    description: "Venue styling, furniture, lighting, draping, staging and decorative elements that transform a space.",
     href: "/services/event-decor",
   },
   {
     title: "Transport & Logistics",
-    description:
-      "Delivery, transportation, installation, collection and full event logistics coordination.",
+    description: "Delivery, transportation, installation, collection and full event logistics coordination.",
     href: "/services/transport-logistics",
   },
   {
     title: "Corporate Events",
-    description:
-      "Professional event infrastructure and production for companies, NGOs, banks and institutions.",
+    description: "Professional event infrastructure and production for companies, NGOs, banks and institutions.",
     href: "/services/corporate-events",
   },
 ];

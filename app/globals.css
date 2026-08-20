@@ -1,11 +1,11 @@
 @import "tailwindcss";
 
 :root {
-  --color-charcoal: #1b1815;
-  --color-ivory: #f6f1e9;
-  --color-champagne: #c6a15b;
-  --color-champagne-dark: #a9843f;
-  --color-stone: #6e685d;
+  --color-charcoal: #1b4332;
+  --color-ivory: #f8faf6;
+  --color-champagne: #8bc34a;
+  --color-champagne-dark: #6b9e36;
+  --color-stone: #6b7280;
 }
 
 @theme inline {
