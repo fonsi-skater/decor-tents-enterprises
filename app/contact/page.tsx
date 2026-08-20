@@ -37,7 +37,7 @@ export default function ContactPage() {
           <div>
             <p className="font-body text-xs uppercase tracking-wider text-champagne mb-2">Phone</p>
             <a href="tel:+254737518202" className="font-heading text-xl hover:text-champagne transition-colors">
-              +254 700 000 000
+              +254 737 518 202
             </a>
           </div>
           <div>
@@ -48,7 +48,7 @@ export default function ContactPage() {
               rel="noopener noreferrer"
               className="font-heading text-xl hover:text-champagne transition-colors"
             >
-              +254 700 000 000
+              +254 737 518 202
             </a>
           </div>
           <div>
