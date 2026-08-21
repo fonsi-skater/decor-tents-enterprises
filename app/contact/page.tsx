@@ -1,20 +1,13 @@
-"use client";
+import type { Metadata } from "next";
+import ContactForm from "@/components/ContactForm";
 
-import { useState } from "react";
+export const metadata: Metadata = {
+  title: "Contact Us",
+  description:
+    "Get in touch with Decor Tents Enterprises via phone, WhatsApp, email or social media to start planning your event.",
+};
 
 export default function ContactPage() {
-  const [form, setForm] = useState({ name: "", phone: "", email: "", message: "" });
-
-  function handleChange(e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) {
-    setForm({ ...form, [e.target.name]: e.target.value });
-  }
-
-  function handleSubmit(e: React.FormEvent) {
-    e.preventDefault();
-    // TODO: wire to Web3Forms (or similar) submission endpoint
-    alert("Form submission isn't connected yet — this will send to email once set up.");
-  }
-
   return (
     <main className="bg-ivory text-charcoal">
       <section className="bg-charcoal text-ivory">
@@ -32,7 +25,6 @@ export default function ContactPage() {
       </section>
 
       <section className="max-w-7xl mx-auto px-6 md:px-10 py-16 md:py-24 grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-20">
-        {/* Contact info */}
         <div className="space-y-8">
           <div>
             <p className="font-body text-xs uppercase tracking-wider text-champagne mb-2">Phone</p>
@@ -85,70 +77,7 @@ export default function ContactPage() {
           </div>
         </div>
 
-        {/* Contact form */}
-        <form onSubmit={handleSubmit} className="space-y-6">
-          <div>
-            <label htmlFor="name" className="font-body text-xs uppercase tracking-wider text-stone block mb-2">
-              Name
-            </label>
-            <input
-              id="name"
-              name="name"
-              type="text"
-              required
-              value={form.name}
-              onChange={handleChange}
-              className="w-full border border-charcoal/20 focus:border-champagne outline-none px-4 py-3 font-body text-sm bg-transparent transition-colors"
-            />
-          </div>
-          <div>
-            <label htmlFor="phone" className="font-body text-xs uppercase tracking-wider text-stone block mb-2">
-              Phone
-            </label>
-            <input
-              id="phone"
-              name="phone"
-              type="tel"
-              value={form.phone}
-              onChange={handleChange}
-              className="w-full border border-charcoal/20 focus:border-champagne outline-none px-4 py-3 font-body text-sm bg-transparent transition-colors"
-            />
-          </div>
-          <div>
-            <label htmlFor="email" className="font-body text-xs uppercase tracking-wider text-stone block mb-2">
-              Email
-            </label>
-            <input
-              id="email"
-              name="email"
-              type="email"
-              required
-              value={form.email}
-              onChange={handleChange}
-              className="w-full border border-charcoal/20 focus:border-champagne outline-none px-4 py-3 font-body text-sm bg-transparent transition-colors"
-            />
-          </div>
-          <div>
-            <label htmlFor="message" className="font-body text-xs uppercase tracking-wider text-stone block mb-2">
-              Message
-            </label>
-            <textarea
-              id="message"
-              name="message"
-              rows={5}
-              required
-              value={form.message}
-              onChange={handleChange}
-              className="w-full border border-charcoal/20 focus:border-champagne outline-none px-4 py-3 font-body text-sm bg-transparent transition-colors resize-none"
-            />
-          </div>
-          <button
-            type="submit"
-            className="inline-flex items-center justify-center bg-champagne hover:bg-champagne-dark text-charcoal font-body text-sm uppercase tracking-wider px-8 py-4 transition-colors"
-          >
-            Send Message
-          </button>
-        </form>
+        <ContactForm />
       </section>
     </main>
   );

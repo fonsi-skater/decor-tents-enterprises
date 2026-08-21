@@ -1,3 +1,11 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "About Us",
+  description:
+    "Learn about Decor Tents Enterprises — our story, mission, vision, values, and what makes us different as an event infrastructure company.",
+};
+
 const values = [
   {
     title: "Reliability",
@@ -50,7 +58,6 @@ export default function AboutPage() {
           </p>
         </div>
         <div>
-          {/* TODO: replace with real team/manufacturing photography */}
           <div className="aspect-[4/3] w-full bg-gradient-to-br from-charcoal via-[#2a2520] to-charcoal border border-champagne/20" />
         </div>
       </section>

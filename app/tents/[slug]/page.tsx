@@ -1,4 +1,5 @@
-import { getTentBySlug, urlFor } from "@/lib/sanity";
+import type { Metadata } from "next";
+import { getTentBySlug, getAllTents, urlFor } from "@/lib/sanity";
 import { notFound } from "next/navigation";
 import LightboxImage from "@/components/LightboxImage";
 
@@ -7,6 +8,21 @@ export const revalidate = 60;
 type PageProps = {
   params: Promise<{ slug: string }>;
 };
+
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+  const { slug } = await params;
+  const tent = await getTentBySlug(slug);
+  if (!tent) return { title: "Tent Not Found" };
+  return {
+    title: tent.name,
+    description: tent.description || `${tent.name} — available for hire from Decor Tents Enterprises.`,
+  };
+}
+
+export async function generateStaticParams() {
+  const tents = await getAllTents();
+  return tents.map((tent) => ({ slug: tent.slug.current }));
+}
 
 export default async function TentDetailPage({ params }: PageProps) {
   const { slug } = await params;

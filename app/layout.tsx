@@ -19,9 +19,26 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
-  title: "Decor Tents Enterprises | We Build the Space. You Create the Moment.",
+  metadataBase: new URL("https://decor-tents-enterprises.vercel.app"),
+  title: {
+    default: "Decor Tents Enterprises | We Build the Space. You Create the Moment.",
+    template: "%s | Decor Tents Enterprises",
+  },
   description:
-    "Event planning, tent manufacturing, decor and logistics for memorable events of every scale.",
+    "Event planning, tent manufacturing, decor and logistics for memorable events of every scale in Kenya.",
+  openGraph: {
+    type: "website",
+    siteName: "Decor Tents Enterprises",
+    title: "Decor Tents Enterprises | We Build the Space. You Create the Moment.",
+    description:
+      "Event planning, tent manufacturing, decor and logistics for memorable events of every scale in Kenya.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Decor Tents Enterprises",
+    description:
+      "Event planning, tent manufacturing, decor and logistics for memorable events of every scale in Kenya.",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
