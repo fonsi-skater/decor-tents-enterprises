@@ -26,6 +26,9 @@ export const metadata: Metadata = {
   },
   description:
     "Event planning, tent manufacturing, decor and logistics for memorable events of every scale in Kenya.",
+  verification: {
+    google: "9pNsymRiJKrd9JPOYBYKQIUHHkeRp1kKQgZEWF7sFKg",
+  },
   openGraph: {
     type: "website",
     siteName: "Decor Tents Enterprises",
