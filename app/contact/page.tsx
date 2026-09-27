@@ -38,7 +38,7 @@ export default function ContactPage() {
               href="https://wa.me/254737518202"
               target="_blank"
               rel="noopener noreferrer"
-              className="font-heading text-xl hover:text-champagne transition-colors"
+              className="font-heading text-xl text-whatsapp hover:text-whatsapp-dark transition-colors"
             >
               +254 737 518 202
             </a>

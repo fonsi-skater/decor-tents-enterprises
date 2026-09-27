@@ -58,7 +58,7 @@ export default function AboutPage() {
           </p>
         </div>
         <div>
-          <div className="aspect-[4/3] w-full bg-gradient-to-br from-charcoal via-[#2a2520] to-charcoal border border-champagne/20" />
+          <div className="aspect-[4/3] w-full bg-panel border border-champagne/20" />
         </div>
       </section>
 

@@ -4,7 +4,6 @@ import Link from "next/link";
 import { useState } from "react";
 
 const navLinks = [
-  { label: "Home", href: "/" },
   { label: "Services", href: "/services" },
   { label: "Tents", href: "/tents" },
   { label: "Events", href: "/events" },
@@ -16,62 +15,103 @@ export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 bg-ivory/95 backdrop-blur border-b border-champagne/20">
-      <div className="max-w-7xl mx-auto px-6 md:px-10 flex items-center justify-between h-20">
-        <Link href="/" className="flex flex-col leading-none">
-          <span className="font-heading text-xl tracking-wide text-charcoal">
-            DECOR TENTS
+    <header className="sticky top-0 z-50 border-b border-charcoal/10 bg-ivory">
+      <div className="mx-auto flex h-[76px] max-w-[1440px] items-center justify-between px-5 sm:px-8 lg:px-12">
+        <Link
+          href="/"
+          className="group flex items-center gap-3"
+          aria-label="Decor Tents Enterprises home"
+          onClick={() => setIsOpen(false)}
+        >
+          <span className="flex h-10 w-10 items-center justify-center bg-champagne text-charcoal transition-colors group-hover:bg-coral">
+            <svg
+              aria-hidden="true"
+              width="25"
+              height="25"
+              viewBox="0 0 28 28"
+              fill="none"
+            >
+              <path
+                d="M3 21.5 14 5l11 16.5M7.2 15.2h13.6M10.6 10.1h6.8M14 5v16.5"
+                stroke="currentColor"
+                strokeWidth="1.7"
+                strokeLinecap="square"
+              />
+              <path d="M3 23.5h22" stroke="currentColor" strokeWidth="1.7" />
+            </svg>
           </span>
-          <span className="font-body text-[10px] tracking-[0.3em] text-stone">
-            ENTERPRISES
+          <span className="flex flex-col leading-none">
+            <span className="font-heading text-[15px] font-extrabold tracking-[-0.055em] text-charcoal sm:text-base">
+              DECOR TENTS
+            </span>
+            <span className="mt-1.5 text-[9px] font-semibold tracking-[0.24em] text-stone">
+              ENTERPRISES
+            </span>
           </span>
         </Link>
 
-        <nav className="hidden md:flex items-center gap-8">
+        <nav
+          className="hidden items-center gap-7 lg:flex"
+          aria-label="Main navigation"
+        >
           {navLinks.map((link) => (
             <Link
               key={link.href}
               href={link.href}
-              className="font-body text-sm uppercase tracking-wider text-charcoal hover:text-champagne-dark transition-colors"
+              className="text-[12px] font-bold tracking-[0.035em] text-charcoal transition-colors hover:text-stone"
             >
               {link.label}
             </Link>
           ))}
         </nav>
 
-        <div className="hidden md:block">
-          <a
-            href="https://wa.me/254737518202"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-block bg-champagne hover:bg-champagne-dark text-charcoal font-body text-sm uppercase tracking-wider px-6 py-3 transition-colors"
-          >
-            WhatsApp Us
-          </a>
-        </div>
+        <a
+          href="https://wa.me/254737518202"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="hidden items-center gap-3 bg-whatsapp px-5 py-3 text-[12px] font-extrabold text-white transition-colors hover:bg-whatsapp-dark lg:inline-flex"
+        >
+          Start a conversation
+          <span aria-hidden="true" className="text-base leading-none">↗</span>
+        </a>
 
         <button
-          className="md:hidden text-charcoal"
-          onClick={() => setIsOpen(!isOpen)}
-          aria-label="Toggle menu"
+          type="button"
+          className="ml-3 flex h-11 w-11 shrink-0 items-center justify-center border border-charcoal/20 text-charcoal lg:hidden"
+          onClick={() => setIsOpen((open) => !open)}
+          aria-label={isOpen ? "Close navigation menu" : "Open navigation menu"}
+          aria-expanded={isOpen}
+          aria-controls="mobile-navigation"
         >
-          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
+          <svg
+            aria-hidden="true"
+            width="23"
+            height="23"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.7"
+          >
             {isOpen ? (
-              <path d="M6 6L18 18M6 18L18 6" strokeLinecap="round" />
+              <path d="m6 6 12 12M18 6 6 18" strokeLinecap="square" />
             ) : (
-              <path d="M3 6h18M3 12h18M3 18h18" strokeLinecap="round" />
+              <path d="M3 7h18M3 12h18M3 17h18" strokeLinecap="square" />
             )}
           </svg>
         </button>
       </div>
 
       {isOpen && (
-        <nav className="md:hidden flex flex-col bg-ivory border-t border-champagne/20 px-6 py-4 gap-4">
+        <nav
+          id="mobile-navigation"
+          className="flex flex-col border-t border-charcoal/10 bg-ivory px-5 pb-6 pt-3 sm:px-8 lg:hidden"
+          aria-label="Mobile navigation"
+        >
           {navLinks.map((link) => (
             <Link
               key={link.href}
               href={link.href}
-              className="font-body text-sm uppercase tracking-wider text-charcoal"
+              className="border-b border-charcoal/10 py-4 text-sm font-semibold text-charcoal transition-colors hover:text-stone"
               onClick={() => setIsOpen(false)}
             >
               {link.label}
@@ -81,9 +121,9 @@ export default function Navbar() {
             href="https://wa.me/254737518202"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-block text-center bg-champagne hover:bg-champagne-dark text-charcoal font-body text-sm uppercase tracking-wider px-6 py-3 mt-2 transition-colors"
+            className="mt-5 inline-flex items-center justify-center gap-3 bg-whatsapp px-5 py-4 text-sm font-extrabold text-white transition-colors hover:bg-whatsapp-dark"
           >
-            WhatsApp Us
+            Start a conversation <span aria-hidden="true">↗</span>
           </a>
         </nav>
       )}

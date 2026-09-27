@@ -36,19 +36,19 @@ export default async function TentsPage() {
                       {image ? (
                         <img src={urlFor(image).width(800).height(1000).url()} alt={tent.name} className="w-full h-full object-cover" />
                       ) : (
-                        <div className="w-full h-full bg-gradient-to-br from-charcoal via-[#2a2520] to-charcoal" />
+                        <div className="w-full h-full bg-panel" />
                       )}
                     </div>
                   </Link>
                   <div className="pt-4">
-                    {tent.category && <p className="font-body text-[10px] uppercase tracking-[0.2em] text-champagne mb-1">{tent.category}</p>}
+                    {tent.category && <p className="font-body text-[10px] uppercase tracking-[0.2em] text-accent-ink mb-1">{tent.category}</p>}
                     <h3 className="font-heading text-xl mb-1">{tent.name}</h3>
                     {(tent.suitable || tent.capacity) && (
                       <p className="font-body text-xs text-stone uppercase tracking-wider mb-3">
                         {tent.suitable} {tent.suitable && tent.capacity ? "·" : ""} {tent.capacity}
                       </p>
                     )}
-                    <Link href={`/tents/${tent.slug.current}`} className="font-body text-xs uppercase tracking-wider text-champagne hover:text-champagne-dark transition-colors">
+                    <Link href={`/tents/${tent.slug.current}`} className="font-body text-xs uppercase tracking-wider text-accent-ink hover:text-charcoal transition-colors">
                       View Details →
                     </Link>
                   </div>

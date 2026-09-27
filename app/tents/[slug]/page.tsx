@@ -58,7 +58,7 @@ export default async function TentDetailPage({ params }: PageProps) {
                 alt={tent.name}
               />
             ) : (
-              <div className="w-full h-full bg-gradient-to-br from-charcoal via-[#2a2520] to-charcoal" />
+              <div className="w-full h-full bg-panel" />
             )}
           </div>
 
@@ -86,7 +86,7 @@ export default async function TentDetailPage({ params }: PageProps) {
           <div className="grid grid-cols-2 gap-6 mb-8">
             {tent.capacity && (
               <div>
-                <p className="font-body text-xs uppercase tracking-wider text-champagne mb-1">
+                <p className="font-body text-xs uppercase tracking-wider text-accent-ink mb-1">
                   Capacity
                 </p>
                 <p className="font-body text-sm text-charcoal">{tent.capacity}</p>
@@ -94,7 +94,7 @@ export default async function TentDetailPage({ params }: PageProps) {
             )}
             {tent.sizes && tent.sizes.length > 0 && (
               <div>
-                <p className="font-body text-xs uppercase tracking-wider text-champagne mb-1">
+                <p className="font-body text-xs uppercase tracking-wider text-accent-ink mb-1">
                   Available Sizes
                 </p>
                 <p className="font-body text-sm text-charcoal">
@@ -104,7 +104,7 @@ export default async function TentDetailPage({ params }: PageProps) {
             )}
             {tent.suitable && (
               <div>
-                <p className="font-body text-xs uppercase tracking-wider text-champagne mb-1">
+                <p className="font-body text-xs uppercase tracking-wider text-accent-ink mb-1">
                   Suitable For
                 </p>
                 <p className="font-body text-sm text-charcoal">{tent.suitable}</p>
@@ -114,7 +114,7 @@ export default async function TentDetailPage({ params }: PageProps) {
 
           {tent.features && tent.features.length > 0 && (
             <>
-              <p className="font-body text-xs uppercase tracking-wider text-champagne mb-3">
+              <p className="font-body text-xs uppercase tracking-wider text-accent-ink mb-3">
                 Features
               </p>
               <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 mb-10">
@@ -123,7 +123,7 @@ export default async function TentDetailPage({ params }: PageProps) {
                     key={feature}
                     className="font-body text-sm text-stone flex items-start gap-2"
                   >
-                    <span className="text-champagne mt-1">—</span>
+                    <span className="text-accent-ink mt-1">—</span>
                     {feature}
                   </li>
                 ))}
@@ -133,14 +133,14 @@ export default async function TentDetailPage({ params }: PageProps) {
 
           {tent.videoUrl && (
             <div className="mb-10">
-              <p className="font-body text-xs uppercase tracking-wider text-champagne mb-3">
+              <p className="font-body text-xs uppercase tracking-wider text-accent-ink mb-3">
                 Video
               </p>
               <a
                 href={tent.videoUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="font-body text-sm text-charcoal underline hover:text-champagne transition-colors"
+                className="font-body text-sm text-charcoal underline hover:text-accent-ink transition-colors"
               >
                 Watch Video →
               </a>

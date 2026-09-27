@@ -38,25 +38,25 @@ export default async function EventDetailPage({ params }: PageProps) {
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 border-y border-charcoal/10 py-8">
           {event.eventType && (
             <div>
-              <p className="font-body text-xs uppercase tracking-wider text-champagne mb-1">Event Type</p>
+              <p className="font-body text-xs uppercase tracking-wider text-accent-ink mb-1">Event Type</p>
               <p className="font-body text-sm">{event.eventType}</p>
             </div>
           )}
           {event.location && (
             <div>
-              <p className="font-body text-xs uppercase tracking-wider text-champagne mb-1">Location</p>
+              <p className="font-body text-xs uppercase tracking-wider text-accent-ink mb-1">Location</p>
               <p className="font-body text-sm">{event.location}</p>
             </div>
           )}
           {event.guestCapacity && (
             <div>
-              <p className="font-body text-xs uppercase tracking-wider text-champagne mb-1">Guest Capacity</p>
+              <p className="font-body text-xs uppercase tracking-wider text-accent-ink mb-1">Guest Capacity</p>
               <p className="font-body text-sm">{event.guestCapacity}</p>
             </div>
           )}
           {event.servicesProvided && event.servicesProvided.length > 0 && (
             <div>
-              <p className="font-body text-xs uppercase tracking-wider text-champagne mb-1">Services Provided</p>
+              <p className="font-body text-xs uppercase tracking-wider text-accent-ink mb-1">Services Provided</p>
               <p className="font-body text-sm">{event.servicesProvided.join(", ")}</p>
             </div>
           )}
@@ -67,7 +67,7 @@ export default async function EventDetailPage({ params }: PageProps) {
         <section className="max-w-7xl mx-auto px-6 md:px-10 py-12 md:py-16">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <div>
-              <p className="font-body text-xs uppercase tracking-[0.2em] text-champagne mb-3">Before</p>
+              <p className="font-body text-xs uppercase tracking-[0.2em] text-accent-ink mb-3">Before</p>
               <div className="aspect-[4/5] w-full bg-charcoal border border-charcoal/10 overflow-hidden">
                 {event.beforeImage ? (
                   <LightboxImage
@@ -75,13 +75,13 @@ export default async function EventDetailPage({ params }: PageProps) {
                     alt={`${event.name} - before`}
                   />
                 ) : (
-                  <div className="w-full h-full bg-gradient-to-br from-charcoal via-[#2a2520] to-charcoal" />
+                  <div className="w-full h-full bg-panel" />
                 )}
               </div>
               <p className="font-body text-sm text-stone mt-3">The empty venue, before any setup began.</p>
             </div>
             <div>
-              <p className="font-body text-xs uppercase tracking-[0.2em] text-champagne mb-3">Setup</p>
+              <p className="font-body text-xs uppercase tracking-[0.2em] text-accent-ink mb-3">Setup</p>
               <div className="aspect-[4/5] w-full bg-charcoal border border-charcoal/10 overflow-hidden">
                 {event.setupImages?.[0] ? (
                   <LightboxImage
@@ -89,13 +89,13 @@ export default async function EventDetailPage({ params }: PageProps) {
                     alt={`${event.name} - setup`}
                   />
                 ) : (
-                  <div className="w-full h-full bg-gradient-to-br from-charcoal via-[#2a2520] to-charcoal" />
+                  <div className="w-full h-full bg-panel" />
                 )}
               </div>
               <p className="font-body text-sm text-stone mt-3">Tent installation, decor and logistics underway.</p>
             </div>
             <div>
-              <p className="font-body text-xs uppercase tracking-[0.2em] text-champagne mb-3">After</p>
+              <p className="font-body text-xs uppercase tracking-[0.2em] text-accent-ink mb-3">After</p>
               <div className="aspect-[4/5] w-full bg-charcoal border border-charcoal/10 overflow-hidden">
                 {event.afterImage ? (
                   <LightboxImage
@@ -103,7 +103,7 @@ export default async function EventDetailPage({ params }: PageProps) {
                     alt={`${event.name} - after`}
                   />
                 ) : (
-                  <div className="w-full h-full bg-gradient-to-br from-charcoal via-[#2a2520] to-charcoal" />
+                  <div className="w-full h-full bg-panel" />
                 )}
               </div>
               <p className="font-body text-sm text-stone mt-3">The finished event, ready for guests.</p>
@@ -118,7 +118,7 @@ export default async function EventDetailPage({ params }: PageProps) {
             href={event.videoUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="font-body text-sm text-charcoal underline hover:text-champagne transition-colors"
+            className="font-body text-sm text-charcoal underline hover:text-accent-ink transition-colors"
           >
             Watch Event Video →
           </a>

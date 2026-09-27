@@ -62,11 +62,11 @@ export default function EventsFilter({ events }: { events: SanityEvent[] }) {
                     className="w-full h-full object-cover"
                   />
                 ) : (
-                  <div className="w-full h-full bg-gradient-to-br from-charcoal via-[#2a2520] to-charcoal" />
+                  <div className="w-full h-full bg-panel" />
                 )}
               </div>
               <div className="pt-4">
-                <p className="font-body text-[10px] uppercase tracking-[0.2em] text-champagne mb-1">
+                <p className="font-body text-[10px] uppercase tracking-[0.2em] text-accent-ink mb-1">
                   {event.eventType} {event.eventType && event.location ? "·" : ""} {event.location}
                 </p>
                 <h3 className="font-heading text-xl mb-1">{event.name}</h3>
