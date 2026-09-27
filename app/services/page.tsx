@@ -31,11 +31,11 @@ export default function ServicesPage() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
           {services.map((service) => (
             <Link key={service.href} href={service.href} className="group block border border-charcoal/10 hover:border-champagne/50 transition-colors">
-              <div className="aspect-[4/3] w-full bg-gradient-to-br from-charcoal via-[#2a2520] to-charcoal" />
+              <div className="aspect-[4/3] w-full bg-panel" />
               <div className="p-6">
-                <h3 className="font-heading text-xl mb-2 group-hover:text-champagne transition-colors">{service.title}</h3>
+                <h3 className="font-heading text-xl mb-2 group-hover:text-accent-ink transition-colors">{service.title}</h3>
                 <p className="font-body text-sm text-stone leading-relaxed mb-4">{service.description}</p>
-                <span className="font-body text-xs uppercase tracking-wider text-champagne">Learn More →</span>
+                <span className="font-body text-xs uppercase tracking-wider text-accent-ink">Learn More →</span>
               </div>
             </Link>
           ))}

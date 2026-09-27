@@ -37,13 +37,13 @@ export default function EventDecorPage() {
           </ul>
         </div>
         <div>
-          <div className="aspect-[4/3] w-full bg-gradient-to-br from-charcoal via-[#2a2520] to-charcoal border border-charcoal/10" />
+          <div className="aspect-[4/3] w-full bg-panel border border-charcoal/10" />
         </div>
       </section>
       <section className="bg-charcoal text-ivory">
         <div className="max-w-7xl mx-auto px-6 md:px-10 py-16 md:py-24 text-center">
           <p className="font-heading text-2xl md:text-3xl mb-6 max-w-2xl mx-auto">Want to Discuss Styling for Your Event?</p>
-          <a href="https://wa.me/254737518202" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center bg-champagne hover:bg-champagne-dark text-charcoal font-body text-sm uppercase tracking-wider px-8 py-4 transition-colors">
+          <a href="https://wa.me/254737518202" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center bg-whatsapp hover:bg-whatsapp-dark text-white font-body text-sm uppercase tracking-wider px-8 py-4 transition-colors">
             WhatsApp Us
           </a>
         </div>

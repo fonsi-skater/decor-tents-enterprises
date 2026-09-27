@@ -26,7 +26,7 @@ export default function TentHirePage() {
       </section>
       <section className="max-w-7xl mx-auto px-6 md:px-10 py-16 md:py-24 grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-20 items-center">
         <div>
-          <div className="aspect-[4/3] w-full bg-gradient-to-br from-charcoal via-[#2a2520] to-charcoal border border-charcoal/10" />
+          <div className="aspect-[4/3] w-full bg-panel border border-charcoal/10" />
         </div>
         <div>
           <p className="font-body text-xs uppercase tracking-[0.3em] text-champagne mb-6">What's Included</p>
@@ -45,7 +45,7 @@ export default function TentHirePage() {
       <section className="bg-charcoal text-ivory">
         <div className="max-w-7xl mx-auto px-6 md:px-10 py-16 md:py-24 text-center">
           <p className="font-heading text-2xl md:text-3xl mb-6 max-w-2xl mx-auto">Interested in Hiring a Tent?</p>
-          <a href="https://wa.me/254737518202" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center bg-champagne hover:bg-champagne-dark text-charcoal font-body text-sm uppercase tracking-wider px-8 py-4 transition-colors">
+          <a href="https://wa.me/254737518202" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center bg-whatsapp hover:bg-whatsapp-dark text-white font-body text-sm uppercase tracking-wider px-8 py-4 transition-colors">
             WhatsApp Us
           </a>
         </div>

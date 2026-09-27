@@ -26,6 +26,8 @@ export default function ContactForm() {
           name="name"
           type="text"
           required
+          autoComplete="name"
+          maxLength={100}
           value={form.name}
           onChange={handleChange}
           className="w-full border border-charcoal/20 focus:border-champagne outline-none px-4 py-3 font-body text-sm bg-transparent transition-colors"
@@ -39,6 +41,9 @@ export default function ContactForm() {
           id="phone"
           name="phone"
           type="tel"
+          autoComplete="tel"
+          inputMode="tel"
+          maxLength={30}
           value={form.phone}
           onChange={handleChange}
           className="w-full border border-charcoal/20 focus:border-champagne outline-none px-4 py-3 font-body text-sm bg-transparent transition-colors"
@@ -53,6 +58,8 @@ export default function ContactForm() {
           name="email"
           type="email"
           required
+          autoComplete="email"
+          maxLength={254}
           value={form.email}
           onChange={handleChange}
           className="w-full border border-charcoal/20 focus:border-champagne outline-none px-4 py-3 font-body text-sm bg-transparent transition-colors"
@@ -67,6 +74,7 @@ export default function ContactForm() {
           name="message"
           rows={5}
           required
+          maxLength={2000}
           value={form.message}
           onChange={handleChange}
           className="w-full border border-charcoal/20 focus:border-champagne outline-none px-4 py-3 font-body text-sm bg-transparent transition-colors resize-none"

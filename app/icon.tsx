@@ -9,15 +9,15 @@ export default function Icon() {
       <div
         style={{
           fontSize: 18,
-          background: "#1b1815",
-          color: "#c6a15b",
+          background: "#182a45",
+          color: "#f4b942",
           width: "100%",
           height: "100%",
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
           fontWeight: 600,
-          fontFamily: "serif",
+          fontFamily: "sans-serif",
         }}
       >
         DT

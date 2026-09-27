@@ -1,11 +1,16 @@
 @import "tailwindcss";
 
 :root {
-  --color-charcoal: #1b4332;
-  --color-ivory: #f8faf6;
-  --color-champagne: #8bc34a;
-  --color-champagne-dark: #6b9e36;
-  --color-stone: #6b7280;
+  --color-charcoal: #182a45;
+  --color-ivory: #f3f5f9;
+  --color-champagne: #f4b942;
+  --color-champagne-dark: #d9951d;
+  --color-stone: #526176;
+  --color-coral: #f0785a;
+  --color-accent-ink: #855700;
+  --color-panel: #243d60;
+  --color-whatsapp: #0d743e;
+  --color-whatsapp-dark: #095d32;
 }
 
 @theme inline {
@@ -14,12 +19,38 @@
   --color-champagne: var(--color-champagne);
   --color-champagne-dark: var(--color-champagne-dark);
   --color-stone: var(--color-stone);
+  --color-coral: var(--color-coral);
+  --color-accent-ink: var(--color-accent-ink);
+  --color-panel: var(--color-panel);
+  --color-whatsapp: var(--color-whatsapp);
+  --color-whatsapp-dark: var(--color-whatsapp-dark);
 
-  --font-heading: var(--font-fraunces);
+  --font-heading: var(--font-manrope);
   --font-body: var(--font-manrope);
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
+  overflow-x: clip;
   background: var(--color-ivory);
   color: var(--color-charcoal);
+}
+
+::selection {
+  background: var(--color-champagne);
+  color: var(--color-charcoal);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-coral);
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
