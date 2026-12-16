@@ -37,7 +37,7 @@ export default function EventPlanningPage() {
           </ul>
         </div>
         <div>
-          <div className="aspect-[4/3] w-full bg-panel border border-charcoal/10" />
+          <img src="/images/event-planning.jpg" alt="Banquet hall laid out with gold and black chair covers and flower centrepieces" className="aspect-[4/3] w-full object-cover border border-charcoal/10" />
         </div>
       </section>
       <section className="bg-charcoal text-ivory">

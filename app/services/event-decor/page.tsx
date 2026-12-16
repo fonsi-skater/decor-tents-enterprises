@@ -37,7 +37,7 @@ export default function EventDecorPage() {
           </ul>
         </div>
         <div>
-          <div className="aspect-[4/3] w-full bg-panel border border-charcoal/10" />
+          <img src="/images/event-decor.jpg" alt="Round table with a gold sequin runner and white chairs with gold sashes on a garden lawn" className="aspect-[4/3] w-full object-cover border border-charcoal/10" />
         </div>
       </section>
       <section className="bg-charcoal text-ivory">

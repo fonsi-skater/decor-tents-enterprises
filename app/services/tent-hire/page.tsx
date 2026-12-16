@@ -26,7 +26,7 @@ export default function TentHirePage() {
       </section>
       <section className="max-w-7xl mx-auto px-6 md:px-10 py-16 md:py-24 grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-20 items-center">
         <div>
-          <div className="aspect-[4/3] w-full bg-panel border border-charcoal/10" />
+          <img src="/images/tent-hire.jpg" alt="White draped gazebo tent on a garden lawn with a lectern and flowers" className="aspect-[4/3] w-full object-cover border border-charcoal/10" />
         </div>
         <div>
           <p className="font-body text-xs uppercase tracking-[0.3em] text-champagne mb-6">What's Included</p>

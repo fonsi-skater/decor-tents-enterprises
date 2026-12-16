@@ -27,6 +27,19 @@ export default function TentManufacturingPage() {
           </p>
         </div>
       </section>
+      <section className="max-w-7xl mx-auto px-6 md:px-10 py-16 md:py-24 grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-20 items-center">
+        <img
+          src="/images/tent-manufacturing.jpg"
+          alt="Steel tent pipes, joints and a fabricated frame in front of the Decor Tents Enterprises workshop wall"
+          className="aspect-[4/3] w-full object-cover border border-charcoal/10"
+        />
+        <div>
+          <p className="font-body text-xs uppercase tracking-[0.3em] text-champagne mb-6">In-House Fabrication</p>
+          <p className="font-heading text-2xl md:text-3xl leading-snug">
+            Frames and canvas are fabricated in-house, engineered for strength and a clean finish.
+          </p>
+        </div>
+      </section>
       <section className="max-w-7xl mx-auto px-6 md:px-10 py-16 md:py-24">
         <p className="font-body text-xs uppercase tracking-[0.3em] text-champagne mb-10">Our Process</p>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">

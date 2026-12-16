@@ -39,7 +39,7 @@ export default function TransportLogisticsPage() {
           </ul>
         </div>
         <div>
-          <div className="aspect-[4/3] w-full bg-panel border border-charcoal/10" />
+          <img src="/images/transport-logistics.jpg" alt="White Mitsubishi delivery truck with a crew member on a lawn, ready to move tents and equipment" className="aspect-[4/3] w-full object-cover border border-charcoal/10" />
         </div>
       </section>
       <section className="bg-charcoal text-ivory">

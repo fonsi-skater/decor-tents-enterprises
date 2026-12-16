@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { getAllTents, urlFor } from "@/lib/sanity";
+import { getAllTents } from "@/lib/sanity";
+import TentsFilter from "@/components/TentsFilter";
 
 export const metadata: Metadata = {
   title: "Tent Catalogue",
-  description: "Browse our full range of event tents — high peak, clear span, transparent, A-frame, corporate and custom structures.",
+  description: "Browse our full range of event tents — high peak, clear span, transparent, A-frame, marquee, gazebo, camping, exhibition and custom structures, plus canopies and table decor.",
 };
 
 export const revalidate = 60;
@@ -26,36 +27,7 @@ export default async function TentsPage() {
         {tents.length === 0 ? (
           <p className="font-body text-stone">No tents published yet. Add one in the Sanity Studio.</p>
         ) : (
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
-            {tents.map((tent) => {
-              const image = tent.coverImage || tent.gallery?.[0];
-              return (
-                <div key={tent._id} className="group">
-                  <Link href={`/tents/${tent.slug.current}`} className="block">
-                    <div className="aspect-[4/5] w-full bg-charcoal border border-charcoal/10 group-hover:border-champagne/50 transition-colors overflow-hidden">
-                      {image ? (
-                        <img src={urlFor(image).width(800).height(1000).url()} alt={tent.name} className="w-full h-full object-cover" />
-                      ) : (
-                        <div className="w-full h-full bg-panel" />
-                      )}
-                    </div>
-                  </Link>
-                  <div className="pt-4">
-                    {tent.category && <p className="font-body text-[10px] uppercase tracking-[0.2em] text-accent-ink mb-1">{tent.category}</p>}
-                    <h3 className="font-heading text-xl mb-1">{tent.name}</h3>
-                    {(tent.suitable || tent.capacity) && (
-                      <p className="font-body text-xs text-stone uppercase tracking-wider mb-3">
-                        {tent.suitable} {tent.suitable && tent.capacity ? "·" : ""} {tent.capacity}
-                      </p>
-                    )}
-                    <Link href={`/tents/${tent.slug.current}`} className="font-body text-xs uppercase tracking-wider text-accent-ink hover:text-charcoal transition-colors">
-                      View Details →
-                    </Link>
-                  </div>
-                </div>
-              );
-            })}
-          </div>
+          <TentsFilter tents={tents} />
         )}
       </section>
     </main>

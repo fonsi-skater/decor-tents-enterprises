@@ -28,13 +28,20 @@ export default function CorporateEventsPage() {
           </p>
         </div>
       </section>
-      <section className="max-w-7xl mx-auto px-6 md:px-10 py-16 md:py-20">
-        <p className="font-body text-xs uppercase tracking-[0.3em] text-champagne mb-6">Services</p>
-        <div className="flex flex-wrap gap-3">
-          {serviceList.map((service) => (
-            <span key={service} className="font-body text-xs uppercase tracking-wider border border-charcoal/20 px-4 py-2">{service}</span>
-          ))}
+      <section className="max-w-7xl mx-auto px-6 md:px-10 py-16 md:py-20 grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-20 items-center">
+        <div>
+          <p className="font-body text-xs uppercase tracking-[0.3em] text-champagne mb-6">Services</p>
+          <div className="flex flex-wrap gap-3">
+            {serviceList.map((service) => (
+              <span key={service} className="font-body text-xs uppercase tracking-wider border border-charcoal/20 px-4 py-2">{service}</span>
+            ))}
+          </div>
         </div>
+        <img
+          src="/images/corporate-events.jpg"
+          alt="Branded exhibition tent with pink draping and corporate banners at a stadium event"
+          className="aspect-[4/3] w-full object-cover border border-charcoal/10"
+        />
       </section>
       <section className="bg-charcoal text-ivory">
         <div className="max-w-7xl mx-auto px-6 md:px-10 py-16 md:py-24">

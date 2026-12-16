@@ -11,8 +11,8 @@ export default function Hero() {
   return (
     <section className="relative isolate min-h-[690px] overflow-hidden bg-charcoal text-ivory sm:min-h-[740px]">
       <img
-        src="https://images.unsplash.com/photo-1641834807478-d3294ea5bbbc?fm=jpg&q=85&w=2400&auto=format&fit=crop"
-        alt="A large event tent illuminated for an evening celebration"
+        src="/hero.jpg"
+        alt="Burgundy and white wedding setup inside an illuminated event tent"
         fetchPriority="high"
         className="absolute inset-0 -z-20 h-full w-full object-cover object-center"
       />

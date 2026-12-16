@@ -58,7 +58,7 @@ export default function AboutPage() {
           </p>
         </div>
         <div>
-          <div className="aspect-[4/3] w-full bg-panel border border-champagne/20" />
+          <img src="/images/about-team.jpg" alt="Decor Tents Enterprises crew member working at the company delivery truck" className="aspect-[4/3] w-full object-cover border border-champagne/20" />
         </div>
       </section>
 
