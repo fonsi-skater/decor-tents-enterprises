@@ -58,7 +58,7 @@ export default function FeaturedTents() {
             return (
               <article key={tent.slug} className={`group ${span}`}>
                 <Link
-                  href={`/tents/${tent.slug}`}
+                  href="/tents"
                   className="block focus-visible:outline-offset-4"
                   aria-label={`Explore ${tent.name}`}
                 >

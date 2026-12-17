@@ -24,9 +24,7 @@ export default function Footer() {
       <div className="mx-auto grid max-w-[1440px] gap-12 px-5 py-16 sm:px-8 md:grid-cols-[1.3fr_1fr_0.8fr_1fr] lg:px-12 lg:py-20">
         <div className="max-w-[330px]">
           <Link href="/" className="inline-flex items-center gap-3">
-            <span className="flex h-10 w-10 items-center justify-center bg-champagne text-xl font-extrabold text-charcoal">
-              D
-            </span>
+            <img src="/logo-mark.png" alt="" width={48} height={48} className="h-12 w-12 shrink-0" />
             <span className="font-heading text-lg font-extrabold tracking-[-0.05em]">
               Decor Tents
             </span>

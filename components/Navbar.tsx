@@ -23,23 +23,13 @@ export default function Navbar() {
           aria-label="Decor Tents Enterprises home"
           onClick={() => setIsOpen(false)}
         >
-          <span className="flex h-10 w-10 items-center justify-center bg-champagne text-charcoal transition-colors group-hover:bg-coral">
-            <svg
-              aria-hidden="true"
-              width="25"
-              height="25"
-              viewBox="0 0 28 28"
-              fill="none"
-            >
-              <path
-                d="M3 21.5 14 5l11 16.5M7.2 15.2h13.6M10.6 10.1h6.8M14 5v16.5"
-                stroke="currentColor"
-                strokeWidth="1.7"
-                strokeLinecap="square"
-              />
-              <path d="M3 23.5h22" stroke="currentColor" strokeWidth="1.7" />
-            </svg>
-          </span>
+          <img
+            src="/logo-mark.png"
+            alt=""
+            width={48}
+            height={48}
+            className="h-12 w-12 shrink-0 transition-opacity group-hover:opacity-85"
+          />
           <span className="flex flex-col leading-none">
             <span className="font-heading text-[15px] font-extrabold tracking-[-0.055em] text-charcoal sm:text-base">
               DECOR TENTS
